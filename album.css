@@ -1,0 +1,23 @@
+nav,.album-top {display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+#settings {font:1.3rem Georgia;margin-left:.5rem;padding:5px 10px}
+#collection {padding-bottom:3rem}
+#seal {margin:1.25rem 0;padding:1rem;text-align:center;border-block:1px solid #bcb5a7}
+#seal p {margin:.35rem 0}
+#clock {font:italic clamp(1.6rem,5vw,3rem) Georgia;font-variant-numeric:tabular-nums}
+#prints {display:grid;grid-template-columns:repeat(auto-fill,minmax(min(145px,45%),1fr));gap:clamp(8px,2vw,22px)}
+.print-card {display:block;color:inherit;text-align:left;padding:7px 7px 12px;border:1px solid #bab4a8;background:#fffdf8;box-shadow:-2px 3px #d9d5cb;min-width:0;font:inherit;overflow-wrap:anywhere}
+.print-card img {width:100%;aspect-ratio:1;object-fit:cover;background:#ede9e0;display:block}
+.print-card b,.print-card em {display:block;margin:8px 3px 0}
+.print-card em,.wish {white-space:pre-wrap;overflow-wrap:anywhere}
+.sealed img {filter:blur(3px)}
+.hide-wishes .wish {display:none}
+dialog {width:min(92vw,430px);max-height:90svh;overflow:auto;border:1px solid #665f52;background:#faf9f5 url("assets/print/paper.png");color:inherit;padding:1.4rem}
+dialog::backdrop {background:#211e19a6}
+dialog h2 {font:italic 1.7rem Georgia;margin:.2rem 0 1rem}
+dialog input {width:100%;display:block;font:1rem Georgia;padding:.65rem;margin:.4rem 0}
+#code {width:min(100%,250px);height:auto;display:block;margin:auto auto 1rem;image-rendering:pixelated}
+#viewer {width:min(92vw,780px)}
+#viewer figure {margin:0 0 1rem}
+#original {display:block;width:100%;height:min(56svh,600px);object-fit:contain;margin-bottom:.8rem}
+#viewer .action {display:inline-block;text-decoration:none}
+#notice:empty,#cool:empty,#scheduleError:empty {display:none}

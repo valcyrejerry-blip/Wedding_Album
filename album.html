@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#faf9f5"><title>Our wedding album · Doiblila &amp; Richard</title>
+<link rel="stylesheet" href="camera.css"><link rel="stylesheet" href="album.css"><script defer src="assets/qr/encoder.js"></script><script defer src="assets/album-zip.js"></script><script defer src="album.js"></script></head>
+<body><main>
+<nav><a href="couple.html" class="back">← Invitation</a><div id="tools" hidden><button id="share" class="text-action">Guest QR</button><button id="settings" aria-label="Reveal settings" title="Reveal settings" class="action">⚙</button></div></nav>
+<header><div class="names" aria-label="Doiblila Mazarello and Richard"><img src="assets/print/bride.png" alt="Doiblila Mazarello"><i>&amp;</i><img src="assets/print/groom.png" alt="Richard"></div><img class="ornament" src="assets/print/divider.png" alt=""></header>
+<form id="login" class="guestbook"><h1>Our wedding album</h1><label>Couple password<input type="password" id="password" required autocomplete="current-password"></label><button class="action primary">Open album</button></form>
+<p id="notice" role="status"></p>
+<section id="collection" hidden>
+<div class="album-top"><div><h1>Our wedding album</h1><p id="count"></p></div><label><input type="checkbox" id="hide"> Hide wishes</label></div>
+<button id="zipAll" class="action" hidden>Download all photos · ZIP</button><p id="zipStatus" role="status"></p><div id="seal"><p id="sealTitle"></p><strong id="clock" role="timer"></strong><p id="revealDate"></p></div>
+<p id="empty" hidden>Your first print will appear here when a guest keeps a photo.</p><div id="prints"></div>
+</section>
+<dialog id="preferences"><form id="schedule"><h2>Reveal settings</h2><label>Open the album on<input type="datetime-local" id="date" required></label><p id="zone"></p><p id="cool"></p><p role="status" id="scheduleError"></p><button class="action primary" id="save">Save reveal time</button> <button type="button" class="text-action" data-close>Close</button></form></dialog>
+<dialog id="qr"><h2>Scan to capture our day</h2><canvas id="code" aria-label="QR code for the guest invitation"></canvas><label>Guest invitation URL<input id="guestURL" type="url"></label><p id="qrNote" role="status"></p><button class="action primary" id="downloadQR">Download QR · PNG</button> <button class="text-action" data-close>Close</button></dialog>
+<dialog id="viewer"><button class="text-action" data-close>Close print</button><figure><img id="original" alt="Wedding photograph"><figcaption><strong id="author"></strong><p class="wish" id="message"></p></figcaption></figure><a id="download" class="action" download>Download photo</a></dialog>
+<img class="flowers" src="assets/images/elements/flower_down.png" alt=""></main></body></html>
+

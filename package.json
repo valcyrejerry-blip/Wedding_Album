@@ -1,0 +1,13 @@
+{
+  "name": "astra-wedding",
+  "private": true,
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server/local.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.95.0"
+  }
+}

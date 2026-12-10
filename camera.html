@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f5">
+  <title>The wedding camera · Doiblila &amp; Richard</title>
+  <link rel="stylesheet" href="camera.css">
+  <script src="camera.js" defer></script>
+</head>
+<body>
+  <main>
+    <a class="back" href="index.html">← Invitation</a>
+    <header>
+      <div class="names" aria-label="Doiblila Mazarello and Richard"><img src="assets/print/bride.png" alt="Doiblila Mazarello"><i aria-hidden="true">&amp;</i><img src="assets/print/groom.png" alt="Richard"></div>
+      <img class="ornament" src="assets/print/divider.png" alt="">
+    </header>
+    <form id="guestbook" class="guestbook" hidden>
+      <h1>Sign the guestbook</h1>
+      <p class="note">The couple receives each photo you keep along with your name and wish. Your name also appears on prints you open in this album.</p>
+      <label>Your name<input id="guestName" required maxlength="80" autocomplete="name"></label>
+      <label>A wish for the couple <i>(optional)</i><textarea id="guestWish" rows="3" maxlength="500"></textarea></label>
+      <button class="action primary">Open my album</button>
+      <p role="status" id="guestStatus"></p>
+    </form>
+    <div class="spread" hidden>
+      <section class="print" aria-label="Wedding camera">
+        <div class="finder">
+          <video muted autoplay playsinline hidden></video>
+          <img id="proof" alt="Your wedding photograph" hidden>
+          <div id="idle"><img src="assets/images/elements/camera.png" alt=""><p id="prompt">Open the camera to frame your first shot.</p></div>
+        </div>
+        <div class="caption"><span id="frameLabel">Frame 01 / 07</span><i>Wedding day</i></div>
+        <p id="credit" hidden></p><div id="controls"></div>
+        <input id="nativeCamera" type="file" accept="image/*" capture="environment" hidden>
+        <input type="file" accept="image/*" id="picker" hidden>
+      </section>
+      <section class="collection" aria-labelledby="albumTitle">
+        <h1 id="albumTitle">Your seven memories</h1>
+        <p class="note">Seven little glimpses of the day, through your eyes.</p>
+        <p id="remaining"></p>
+        <ol id="album" aria-label="Your seven photo slots"></ol>
+        <p class="storage" id="storage">Kept in this browser. Download a photo to save a copy.</p>
+        <p role="status" id="delivery"></p><button hidden id="retrySync" class="text-action">Retry delivery</button><p role="status" id="status"></p>
+      </section>
+    </div>
+    <img class="flowers" src="assets/images/elements/flower_down.png" alt="">
+  </main>
+</body>
+</html>
+

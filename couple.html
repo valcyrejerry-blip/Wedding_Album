@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#faf9f5">
+  <title>Doiblila Mazarello &amp; Richard · Our wedding album</title>
+  <meta name="description" content="Today, through your eyes. Seven little wedding memories for Doiblila Mazarello and Richard.">
+  <script>document.documentElement.classList.add('opening')</script>
+  <link rel="preload" as="image" href="assets/print/cloud-3.webp">
+  <link rel="preload" as="image" href="assets/print/wing-up.png">
+  <link rel="preload" as="image" href="assets/print/wing-down.png">
+  <link rel="stylesheet" href="style.css">
+  <script async src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <main class="paper" aria-label="Wedding invitation">
+    <article class="card couple-entry" aria-labelledby="names">
+      <svg class="frame" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M 398 23 H 970 V 795" pathLength="1"/>
+        <path d="M 730 971 H 30 V 278" pathLength="1"/>
+      </svg>
+      <img class="flower flower-top" src="assets/images/elements/flowers_up.png" alt="">
+      <img class="flower flower-bottom" src="assets/images/elements/flower_down.png" alt="">
+      <img class="couple" src="assets/print/couple.png" alt="Line drawing of the bride and groom embracing">
+      <h1 id="names" class="sr-only">Doiblila Mazarello and Richard</h1>
+      <img class="bride" src="assets/print/bride.png" alt="">
+      <img class="rings" src="assets/print/rings.png" alt="">
+      <img class="groom" src="assets/print/groom.png" alt="">
+      <div class="camera"><img src="assets/images/elements/camera.png" alt="A camera surrounded by flowers"></div>
+      <img class="divider" src="assets/print/divider.png" alt="">
+      <h2 class="heading">Our day, held by you.</h2>
+      <p class="subtitle">A wedding album for two</p>
+      <button data-next="album.html" class="capture" type="button">Open our album</button>
+    </article>
+  </main>
+  <div class="sky" aria-hidden="true">
+    <div class="bank left"></div><div class="bank right"></div>
+    <div class="wisps"></div><div class="flock"></div>
+  </div>
+  <button class="skip" type="button">Skip animation <span aria-hidden="true">↗</span></button>
+  <div class="shutter" aria-hidden="true"><i></i><i></i></div>
+  <div class="flash" aria-hidden="true"></div>
+</body>
+</html>
+

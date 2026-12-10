@@ -1,0 +1,49 @@
+:root { color-scheme:light; --paper:#faf9f5; --ink:#22201e; --muted:#625e56; }
+* { box-sizing:border-box; }
+[hidden] { display:none!important; }
+body { margin:0; padding:clamp(8px,2vw,24px); min-height:100svh; display:grid; place-items:center; color:var(--ink); background:var(--paper) url("assets/print/paper.png"); font-family:Georgia,"Times New Roman",serif; }
+main { width:min(100%,1080px); position:relative; isolation:isolate; border:1px solid var(--ink); padding:clamp(15px,4vw,54px); }
+.back,.text-action,a { color:inherit; }
+.back { font:italic .92rem Georgia,serif; text-decoration:none; display:inline-flex; align-items:center; min-height:44px; }
+header { text-align:center; margin:8px auto clamp(14px,2.8vw,36px); }
+.names { display:flex; align-items:center; justify-content:center; gap:2%; }
+.names img { width: min(51%,270px); height:auto; }
+.names img:last-child { width:min(24%,130px); }
+.names i { font-size:1.3rem; }
+.ornament { display:block; width:min(36%,180px); margin:12px auto 0; }
+.spread { display:grid; gap:24px; align-items:center; }
+.print { min-width:0; padding:12px 12px 14px; background:#fffefa; border:1px solid #56524a; box-shadow:-3px 4px 0 #dbd7cf; }
+.finder { position:relative; aspect-ratio:4/3; width:100%; background:#efede6 url("assets/print/paper.png"); border:1px solid #bab6aa; display:grid; place-items:center; overflow:hidden; }
+.finder::after { content:""; position:absolute; inset:8px; border:1px solid #524d4640; pointer-events:none; }
+.finder video,.finder #proof { width:100%; height:100%; position:absolute; inset:0; object-fit:contain; background:#211f1d; }
+#idle { text-align:center; max-width:83%; color:var(--muted); }
+#idle img { width:clamp(68px,20vw,128px); }
+#idle p { font-size:.95rem; margin:.5rem 0; }
+.caption { display:flex; justify-content:space-between; align-items:center; padding:12px 2px; font-size:.88rem; }
+.caption span { font: .75rem/1.4 system-ui,sans-serif; letter-spacing:.12em; text-transform:uppercase; }
+#controls { display:flex; align-items:center; justify-content:center; gap:7px 14px; flex-wrap:wrap; border-top:1px solid #d8d4cb; padding-top:12px; }
+button,.action { font:inherit; cursor:pointer; }
+.action { color:var(--ink); background:#fffefa; border:1px solid; border-radius:6px; padding:10px 16px; min-height:44px; }
+.primary { background:var(--ink); color:#fffefa; font-style:italic; }
+.text-action { background:none; border:0; text-decoration:underline; text-underline-offset:4px; padding:8px 2px; min-height:44px; font-size:.92rem; }
+button:focus-visible,a:focus-visible { outline:2px solid var(--ink); outline-offset:3px; }
+button:disabled { opacity:.5; cursor:default; }
+h1 { font:italic 500 clamp(1.9rem,4vw,3.1rem)/1.08 Georgia,serif; margin:0; }
+.note { margin:9px 0 18px; line-height:1.5; }
+#album { display:grid; grid-template-columns:repeat(4,1fr); gap:9px; list-style:none; margin:0; padding:0; }
+#album li { position:relative; aspect-ratio:1.05; }
+.slot { width:100%; height:100%; display:grid; place-items:center; padding:4px 4px 12px; border:1px solid #bdb9af; background:#fffefa; color:#716c62; font:italic 1rem Georgia,serif; }
+.slot img { width:100%; height:100%; min-height:0; object-fit:cover; }
+.slot small { position:absolute; bottom:0; right:4px; font:9px/12px Georgia,serif; }
+.storage,#status { font-size:.83rem; line-height:1.5; max-width:80%; }
+.storage { color:var(--muted); margin:14px 0 0; }
+#status:empty { margin:0; }
+.flowers { position:absolute; bottom:-1px; right:-1px; width:min(22%,118px); z-index:-1; pointer-events:none; }
+@media(min-width:740px) { .spread { grid-template-columns:1.25fr 1fr; gap:clamp(28px,5vw,70px); } .collection { padding-bottom:18px; } }
+@media(max-width:739px) { .back { min-height:36px; } .print { padding:8px 8px 12px; } header { margin-top:0; } .collection { padding-bottom:12px; } }
+.guestbook { max-width:29rem; margin:0 auto 2rem; }
+.guestbook label { display:block; margin:1rem 0; }
+.guestbook input,.guestbook textarea { display:block; width:100%; padding:.75rem; margin-top:.4rem; background:#fffefa; color:var(--ink); border:1px solid #969083; border-radius:4px; font:1rem Georgia,serif; }
+.guestbook textarea { resize:vertical; }
+#credit { white-space:pre-line; overflow-wrap:anywhere; line-height:1.5; margin:0 0 .8rem; }
+#remaining { font-size:.9rem; }
